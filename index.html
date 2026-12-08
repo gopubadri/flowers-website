@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venkata Ramana Flower Decorations</title>
+<style>
+  :root { --rose:#b0175a; --rose-deep:#7a0f3c; --rose-soft:#fbe3ee; --blush:#fff6f9; --leaf:#2f7a4a;
+    --ink:#2d2230; --muted:#7a6b74; --line:#f0d9e3; --shadow:0 10px 30px rgba(122,15,60,.10); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:"Segoe UI",system-ui,-apple-system,sans-serif; background:var(--blush); color:var(--ink); line-height:1.6; }
+
+  header.hero { position:relative; min-height:600px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center;
+    text-align:center; padding:0 20px 64px; background:#fff url(images/hero.jpg) center top / cover no-repeat; }
+  header.hero::after { content:""; position:absolute; inset:auto 0 0 0; height:45%; background:linear-gradient(180deg,rgba(255,255,255,0),#fff 85%); }
+  .hero-inner { position:relative; z-index:1; }
+  header.hero .eyebrow { font-size:13px; letter-spacing:.32em; text-transform:uppercase; color:var(--leaf); font-weight:700; }
+  header.hero h1 { font-family:Georgia,"Times New Roman",serif; font-weight:700; color:var(--rose-deep);
+    font-size:clamp(30px,5.2vw,52px); line-height:1.15; margin:12px 0 10px; text-wrap:balance; }
+  header.hero p { color:#6b3a52; font-size:18px; }
+  .cta { display:inline-block; margin-top:26px; background:var(--rose); color:#fff; padding:13px 30px; border-radius:999px;
+    text-decoration:none; font-weight:700; box-shadow:0 8px 22px rgba(176,23,90,.30); }
+
+  nav.menu { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.92); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line); overflow-x:auto; white-space:nowrap; padding:12px 16px; text-align:center; }
+  nav.menu a { display:inline-block; margin:0 3px; padding:7px 15px; border-radius:999px; color:var(--rose); text-decoration:none; font-size:14px; font-weight:600; }
+  nav.menu a:hover { background:var(--rose-soft); }
+
+  main { max-width:1080px; margin:0 auto; padding:12px 18px 70px; }
+  section { margin-top:64px; scroll-margin-top:70px; }
+  .sec-head { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
+  .emoji { width:52px; height:52px; border-radius:16px; background:#fff; box-shadow:var(--shadow); display:grid; place-items:center; font-size:26px; flex:none; }
+  .sec-head h2 { font-family:Georgia,"Times New Roman",serif; font-size:30px; color:var(--rose-deep); line-height:1.2; }
+  .sub { color:var(--muted); font-size:15px; }
+
+  .tile { border-radius:26px; overflow:hidden; box-shadow:var(--shadow); background:#fff; }
+  .cover { height:340px; }
+  .cover img { width:100%; height:100%; object-fit:cover; display:block; }
+  .cover.empty { display:grid; place-items:center; background:linear-gradient(135deg,#fde2ec,#fbd0e0); font-size:70px; }
+
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:14px; margin-top:16px; }
+  .gallery figure { border-radius:20px; overflow:hidden; box-shadow:var(--shadow); background:#fff; }
+  .gallery img { width:100%; height:210px; object-fit:cover; display:block; cursor:zoom-in; transition:transform .3s ease; }
+  .gallery img:hover { transform:scale(1.05); }
+  .soon { margin-top:14px; color:var(--muted); font-style:italic; }
+
+  .contact { margin-top:72px; border-radius:30px; padding:44px 24px; text-align:center; color:#fff;
+    background:linear-gradient(135deg,var(--rose),var(--rose-deep)); box-shadow:0 18px 40px rgba(122,15,60,.25); }
+  .contact h2 { font-family:Georgia,"Times New Roman",serif; font-size:30px; }
+  .contact .owner { font-size:20px; font-weight:700; margin-top:8px; }
+  .contact .phone { font-size:24px; margin:8px 0 22px; font-weight:700; }
+  .btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn { padding:13px 26px; border-radius:999px; text-decoration:none; font-weight:700; }
+  .btn.call { background:#fff; color:var(--rose); }
+  .btn.wa { background:#25d366; color:#fff; }
+
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:34px 16px 44px; }
+
+  .lb { position:fixed; inset:0; background:rgba(40,8,24,.9); display:flex; align-items:center; justify-content:center; z-index:50; padding:16px; cursor:zoom-out; }
+  .lb[hidden] { display:none; }
+  .lb img { max-width:100%; max-height:90vh; border-radius:18px; }
+
+  @media (max-width:600px) {
+    header.hero { min-height:520px; padding-bottom:44px; }
+    .cover { height:240px; }
+    .gallery img { height:150px; }
+    .sec-head h2 { font-size:24px; }
+    .contact { border-radius:22px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Fresh flowers · Decorations</div>
+    <h1>Venkata Ramana Flower Decorations</h1>
+    <p>Beautiful decorations for every celebration</p>
+    <a class="cta" href="tel:+917075555702">📞 Call to Order</a>
+  </div>
+</header>
+<nav class="menu">
+  <a href="#puvvula">Puvvula Dandalu</a>
+  <a href="#pelli-jadalu">Pelli Jadalu</a>
+  <a href="#mancham">First Night</a>
+  <a href="#bouquets">Bouquets</a>
+  <a href="#haldi">Haldi</a>
+  <a href="#car">Car</a>
+  <a href="#mandapam">Mandapam</a>
+  <a href="#birthday">Birthday</a>
+  <a href="#gudi">Gudi</a>
+  <a href="#baby">Baby Welcome</a>
+  <a href="#housewarming">House Warming</a>
+  <a href="#engagement">Engagement</a>
+  <a href="#contact">Contact</a>
+</nav>
+<main>
+
+  <section id="puvvula">
+    <div class="sec-head"><span class="emoji">🌼</span><div><h2>Puvvula Dandalu</h2><p class="sub">Hand-strung garlands in traditional and modern styles.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/puvvula/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/puvvula/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/puvvula/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/puvvula/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/puvvula/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/puvvula/05.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="pelli-jadalu">
+    <div class="sec-head"><span class="emoji">💮</span><div><h2>Pelli Jadalu</h2><p class="sub">Flower braids for brides, decorated with fresh blooms.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/pelli-jadalu/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/pelli-jadalu/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/pelli-jadalu/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/pelli-jadalu/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/pelli-jadalu/04.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="mancham">
+    <div class="sec-head"><span class="emoji">🛏️</span><div><h2>First Night Mancham</h2><p class="sub">Romantic bedroom décor with flowers for the first night.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/mancham/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/mancham/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/mancham/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/mancham/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/mancham/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/mancham/05.jpg" alt="" loading="lazy"></figure><figure><img src="images/mancham/06.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="bouquets">
+    <div class="sec-head"><span class="emoji">💐</span><div><h2>Bouquets</h2><p class="sub">Hand-tied bouquets for every occasion.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/bouquets/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/bouquets/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/bouquets/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/bouquets/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/bouquets/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/bouquets/05.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="haldi">
+    <div class="sec-head"><span class="emoji">🌻</span><div><h2>Haldi Decoration</h2><p class="sub">Bright, cheerful décor for the haldi ceremony.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/haldi/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/haldi/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/haldi/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/haldi/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/haldi/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/haldi/05.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="car">
+    <div class="sec-head"><span class="emoji">🚗</span><div><h2>Car Decoration</h2><p class="sub">Flower décor for wedding cars and special rides.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/car/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/car/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/car/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/car/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/car/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/car/05.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="mandapam">
+    <div class="sec-head"><span class="emoji">🎋</span><div><h2>Pelli Mandapam</h2><p class="sub">Full wedding mandapam décor.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/mandapam/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/mandapam/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/mandapam/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/mandapam/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/mandapam/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/mandapam/05.jpg" alt="" loading="lazy"></figure><figure><img src="images/mandapam/06.jpg" alt="" loading="lazy"></figure><figure><img src="images/mandapam/07.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="birthday">
+    <div class="sec-head"><span class="emoji">🎈</span><div><h2>Birthday Décor</h2><p class="sub">Fun and colourful décor for birthdays.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/birthday/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/birthday/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/birthday/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/birthday/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/birthday/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/birthday/05.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="gudi">
+    <div class="sec-head"><span class="emoji">🪔</span><div><h2>Gudi Décor</h2><p class="sub">Decoration for the gudi (temple/ceremonial) setup.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/gudi/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/gudi/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/gudi/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/gudi/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/gudi/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/gudi/05.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="baby">
+    <div class="sec-head"><span class="emoji">🍼</span><div><h2>Baby Welcome Décor</h2><p class="sub">Warm welcome décor for the newborn.</p></div></div>
+    <div class="tile"><div class="cover empty"><span>🍼</span></div></div>
+    <p class="soon">Photos coming soon.</p>
+  </section>
+
+  <section id="housewarming">
+    <div class="sec-head"><span class="emoji">🏠</span><div><h2>House Warming Décor</h2><p class="sub">Welcoming décor for the new home.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/housewarming/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/housewarming/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/housewarming/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/housewarming/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/housewarming/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/housewarming/05.jpg" alt="" loading="lazy"></figure><figure><img src="images/housewarming/06.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section id="engagement">
+    <div class="sec-head"><span class="emoji">🍎</span><div><h2>Sweets &amp; Fruits Packing</h2><p class="sub">Beautifully packed sweets and fruits for engagement ceremonies.</p></div></div>
+    <div class="tile"><div class="cover"><img src="images/engagement/01.jpg" alt="" loading="lazy"></div></div>
+    <div class="gallery"><figure><img src="images/engagement/01.jpg" alt="" loading="lazy"></figure><figure><img src="images/engagement/02.jpg" alt="" loading="lazy"></figure><figure><img src="images/engagement/03.jpg" alt="" loading="lazy"></figure><figure><img src="images/engagement/04.jpg" alt="" loading="lazy"></figure><figure><img src="images/engagement/05.jpg" alt="" loading="lazy"></figure><figure><img src="images/engagement/06.jpg" alt="" loading="lazy"></figure></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <div class="owner">Venkata Ramana</div>
+    <div class="phone">+91 70755 55702</div>
+    <div class="btns">
+      <a class="btn call" href="tel:+917075555702">📞 Call Now</a>
+      <a class="btn wa" href="https://wa.me/917075555702" target="_blank" rel="noopener">💬 WhatsApp</a>
+    </div>
+  </section>
+</main>
+<footer>© Venkata Ramana Flower Decorations · All rights reserved</footer>
+<div id="lb" class="lb" hidden><img alt=""></div>
+<script>
+const lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+document.querySelectorAll('.gallery img').forEach(img => img.addEventListener('click', () => {
+  lbImg.src = img.src; lb.hidden = false;
+}));
+lb.addEventListener('click', () => { lb.hidden = true; lbImg.src = ''; });
+</script>
+</body>
+</html>

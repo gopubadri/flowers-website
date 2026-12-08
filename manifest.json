@@ -1,0 +1,202 @@
+{
+ "puvvula": [
+  {
+   "file": "images/puvvula/01.jpg"
+  },
+  {
+   "file": "images/puvvula/02.jpg"
+  },
+  {
+   "file": "images/puvvula/03.jpg"
+  },
+  {
+   "file": "images/puvvula/04.jpg"
+  },
+  {
+   "file": "images/puvvula/05.jpg"
+  }
+ ],
+ "pelli-jadalu": [
+  {
+   "file": "images/pelli-jadalu/01.jpg"
+  },
+  {
+   "file": "images/pelli-jadalu/02.jpg"
+  },
+  {
+   "file": "images/pelli-jadalu/03.jpg"
+  },
+  {
+   "file": "images/pelli-jadalu/04.jpg"
+  }
+ ],
+ "mancham": [
+  {
+   "file": "images/mancham/01.jpg"
+  },
+  {
+   "file": "images/mancham/02.jpg"
+  },
+  {
+   "file": "images/mancham/03.jpg"
+  },
+  {
+   "file": "images/mancham/04.jpg"
+  },
+  {
+   "file": "images/mancham/05.jpg"
+  },
+  {
+   "file": "images/mancham/06.jpg"
+  }
+ ],
+ "bouquets": [
+  {
+   "file": "images/bouquets/01.jpg"
+  },
+  {
+   "file": "images/bouquets/02.jpg"
+  },
+  {
+   "file": "images/bouquets/03.jpg"
+  },
+  {
+   "file": "images/bouquets/04.jpg"
+  },
+  {
+   "file": "images/bouquets/05.jpg"
+  }
+ ],
+ "haldi": [
+  {
+   "file": "images/haldi/01.jpg"
+  },
+  {
+   "file": "images/haldi/02.jpg"
+  },
+  {
+   "file": "images/haldi/03.jpg"
+  },
+  {
+   "file": "images/haldi/04.jpg"
+  },
+  {
+   "file": "images/haldi/05.jpg"
+  }
+ ],
+ "car": [
+  {
+   "file": "images/car/01.jpg"
+  },
+  {
+   "file": "images/car/02.jpg"
+  },
+  {
+   "file": "images/car/03.jpg"
+  },
+  {
+   "file": "images/car/04.jpg"
+  },
+  {
+   "file": "images/car/05.jpg"
+  }
+ ],
+ "mandapam": [
+  {
+   "file": "images/mandapam/01.jpg"
+  },
+  {
+   "file": "images/mandapam/02.jpg"
+  },
+  {
+   "file": "images/mandapam/03.jpg"
+  },
+  {
+   "file": "images/mandapam/04.jpg"
+  },
+  {
+   "file": "images/mandapam/05.jpg"
+  },
+  {
+   "file": "images/mandapam/06.jpg"
+  },
+  {
+   "file": "images/mandapam/07.jpg"
+  }
+ ],
+ "birthday": [
+  {
+   "file": "images/birthday/01.jpg"
+  },
+  {
+   "file": "images/birthday/02.jpg"
+  },
+  {
+   "file": "images/birthday/03.jpg"
+  },
+  {
+   "file": "images/birthday/04.jpg"
+  },
+  {
+   "file": "images/birthday/05.jpg"
+  }
+ ],
+ "gudi": [
+  {
+   "file": "images/gudi/01.jpg"
+  },
+  {
+   "file": "images/gudi/02.jpg"
+  },
+  {
+   "file": "images/gudi/03.jpg"
+  },
+  {
+   "file": "images/gudi/04.jpg"
+  },
+  {
+   "file": "images/gudi/05.jpg"
+  }
+ ],
+ "baby": [],
+ "housewarming": [
+  {
+   "file": "images/housewarming/01.jpg"
+  },
+  {
+   "file": "images/housewarming/02.jpg"
+  },
+  {
+   "file": "images/housewarming/03.jpg"
+  },
+  {
+   "file": "images/housewarming/04.jpg"
+  },
+  {
+   "file": "images/housewarming/05.jpg"
+  },
+  {
+   "file": "images/housewarming/06.jpg"
+  }
+ ],
+ "engagement": [
+  {
+   "file": "images/engagement/01.jpg"
+  },
+  {
+   "file": "images/engagement/02.jpg"
+  },
+  {
+   "file": "images/engagement/03.jpg"
+  },
+  {
+   "file": "images/engagement/04.jpg"
+  },
+  {
+   "file": "images/engagement/05.jpg"
+  },
+  {
+   "file": "images/engagement/06.jpg"
+  }
+ ]
+}
